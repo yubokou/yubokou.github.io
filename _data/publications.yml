@@ -22,7 +22,7 @@
   title: "Gaming Together on Discord: Teen Gamer's Cross-Platform Practices"
   authors: "Elena Koung, Xinning Gui, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 10, 7, Article GAMES034"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 10, 7, Article GAMES034, 34 pages"
   type: paper
   link: "https://doi.org/10.1145/3831286"
 
@@ -30,7 +30,7 @@
   title: "From Stream to Stake: Gamblification Practices and User Perceptions on Twitch"
   authors: "Yunhan Liu, Sam Moradzadeh, Qiurong Song, Yubo Kou, and Xinning Gui"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 10, 7, Article GAMES031"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 10, 7, Article GAMES031, 39 pages"
   type: paper
   link: "https://doi.org/10.1145/3831281"
 
@@ -38,7 +38,7 @@
   title: "Making the Gig Economy Infrastructure Work: Gig Drivers’ Adaptive, Algorithmic, and Social Knowledge Practices"
   authors: "Rie Helene Hernandez, Qiurong Song, Yubo Kou, and Xinning Gui"
   venue: "JCSCW"
-  venue_full: "Computer Supported Cooperative Work, 35, 1"
+  venue_full: "Computer Supported Cooperative Work, 35, 1, Article 1, 35 pages"
   type: paper
   link: "https://doi.org/10.1007/s10606-026-09536-6"
 
@@ -46,7 +46,7 @@
   title: "\"I usually profit because I know when to stop\": Understanding Teenagers’ Risk Perception and Mitigation Strategies of Gambling from Reddit"
   authors: "Yunhan Liu, Elena Koung, Qiurong Song, Yubo Kou, and Xinning Gui"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 10, 2, Article CSCW023, 34 pages"
   type: paper
   link: "https://doi.org/10.1145/3788059"
 
@@ -54,7 +54,7 @@
   title: "How Children Assess Digital Safety Risk in Gaming Platforms: A Case Study of Roblox"
   authors: "Zinan Zhang, Qiurong Song, Xinning Gui, Junnan Yu, Sunhye Bai, and Yubo Kou"
   venue: "CCS"
-  venue_full: "Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS 2026), The Hague, Netherlands"
+  venue_full: "Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS 2026), The Hague, Netherlands, 5046–5060"
   type: paper
   link: "https://doi.org/10.1145/3830454.3846726"
 
@@ -62,7 +62,7 @@
   title: "Player Safety by Design: Co-Designing Child-Centered Safety Mechanisms with Children"
   authors: "Zinan Zhang, Qiurong Song, Rie Helene (Lindy) Hernandez, Yunhan Liu, Elena Koung, Junnan Yu, Sunhye Bai, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain, 21 pages"
   type: paper
   link: "https://doi.org/10.1145/3772318.3791090"
 
@@ -70,7 +70,7 @@
   title: "Surveillance as Care: Configuring Baby Monitors in the Home"
   authors: "Qiurong Song, Yunhan Liu, Zinan Zhang, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain, 16 pages"
   type: paper
   link: "https://doi.org/10.1145/3772318.3791462"
 
@@ -78,7 +78,7 @@
   title: "Why Creators Break Rules: Quantitative Evidence on Moral Disengagement and Self-Control"
   authors: "Yao Li, Rie Helene (Lindy) Hernandez, Xinning Gui, and Yubo Kou"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain, 27 pages"
   type: paper
   link: "https://doi.org/10.1145/3772318.3791692"
 
@@ -86,7 +86,7 @@
   title: "Teen Vigilance: Navigating Risky Social Interactions on Discord"
   authors: "Elena Koung, Yunhan Liu, Zinan Zhang, Xinning Gui, and Yubo Kou"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2026), Barcelona, Spain, 22 pages"
   type: paper
   link: "https://doi.org/10.1145/3772318.3790781"
 
@@ -101,7 +101,7 @@
   title: "Usable Anonymity in Reproductive Health Privacy"
   authors: "Qiurong Song, Yanlai Wu, Rie Helene (Lindy) Hernandez, Yao Li, Yubo Kou, and Xinning Gui"
   venue: "IEEE S&P"
-  venue_full: "2026 IEEE Symposium on Security and Privacy (S&P 2026)"
+  venue_full: "2026 IEEE Symposium on Security and Privacy (S&P 2026), 3627–3646"
   type: paper
   award: "Best Social Impact Award, CSAW 2026 Applied Research Competition"
   link: "https://doi.org/10.1109/sp63933.2026.00023"
@@ -110,7 +110,7 @@
   title: "Coding as Cultural Expression: Understanding How Children Draw on and Transform Cultural Resources"
   authors: "Zhiye Fang, Yuqi Wang, Jianing Hu, Qi Yang, Lianmei Dong, Yubo Kou, and Junnan Yu"
   venue: "ISLS"
-  venue_full: "the International Society of the Learning Sciences Annual Meeting (ISLS), Irvine, CA, USA"
+  venue_full: "the International Society of the Learning Sciences Annual Meeting (ISLS), Irvine, CA, USA, 2576–2578"
   type: other
   link: "https://doi.org/10.22318/icls2026.750592"
 
@@ -125,7 +125,7 @@
   title: "More Than Just Microtransactions: Predatory Monetization in User-Generated Games"
   authors: "Zinan Zhang, Sam Moradzadeh, Xinning Gui, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES031"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES031, 889–921"
   type: paper
   link: "https://doi.org/10.1145/3748626"
 
@@ -133,7 +133,7 @@
   title: "Gendered Toxicity in Competitive Gaming: Women’s Perceptions and Responses"
   authors: "Elena Koung, Zinan Zhang, Xinning Gui, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES015"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES015, 415–446"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3748610"
@@ -142,7 +142,7 @@
   title: "Fake Game but Real Play: Exploring Player Motivations and Coping Strategies with Fake Games"
   authors: "Sam Moradzadeh, Jeffrey Seihoon Oh, Xinning Gui, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES021"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 9, 6, Article GAMES021, 606–636"
   type: paper
   link: "https://doi.org/10.1145/3748616"
 
@@ -150,7 +150,7 @@
   title: "The State of Video Game Research in Computer-Supported Cooperative Work – A Systematic Literature Review"
   authors: "Sam Moradzadeh, Zinan Zhang, Xinning Gui, and Yubo Kou"
   venue: "JCSCW"
-  venue_full: "Computer Supported Cooperative Work, 34, 2, 587-638"
+  venue_full: "Computer Supported Cooperative Work, 34, 2, 587–638"
   type: paper
   link: "https://doi.org/10.1007/s10606-025-09519-z"
 
@@ -165,7 +165,7 @@
   title: "Dangerous Playgrounds: Child Players’ Encounters with Design-Mediated Risks on User Generated Game Platforms and Their Safety Practices"
   authors: "Zinan Zhang, Xinning Gui, Junnan Yu, Sunhye Bai, and Yubo Kou"
   venue: "IDC"
-  venue_full: "Proceedings of the 24th ACM Conference on Interaction Design and Children (IDC 2025), Reykjavík, Iceland"
+  venue_full: "Proceedings of the 24th ACM Conference on Interaction Design and Children (IDC 2025), Reykjavík, Iceland, 296–313"
   type: paper
   link: "https://doi.org/10.1145/3713043.3728858"
 
@@ -173,7 +173,7 @@
   title: "Understanding Users’ Perception of Personally Identifiable Information"
   authors: "Qiurong Song, Yanlai Wu, Rie Helena (Lindy) Hernandez, Yao Li, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan, 24 pages"
   type: paper
   link: "https://doi.org/10.1145/3706598.3713783"
 
@@ -181,7 +181,7 @@
   title: "“The System is Made to Inherently Push Child Gambling in my Opinion”: Child Safety, Monetization, and Moderation on Roblox"
   authors: "Yubo Kou, Rie Helena (Lindy) Hernandez, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan, 18 pages"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3706598.3713170"
@@ -190,7 +190,7 @@
   title: "Weighing Benefits and Harms: Parental Mediation on Social Video Platforms"
   authors: "Renkai Ma, Yao Li, Sunhye Bai, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan, 26 pages"
   type: paper
   link: "https://doi.org/10.1145/3706598.3713422"
 
@@ -205,7 +205,7 @@
   title: "Ethical Challenges in Video Game Research: Experiences and Reflections"
   authors: "Arianna Boldi, Selina Cho, Yubo Kou, Amon Rapp, and Max V. Birk"
   venue: "Interactions"
-  venue_full: "Interactions, 32, 3, 34-39"
+  venue_full: "Interactions, 32, 3, 34–39"
   type: other
   link: "https://doi.org/10.1145/3723137"
 
@@ -213,7 +213,7 @@
   title: "Toxicity by Game Design: How Players Perceive the Influence of Game Design on Toxicity"
   authors: "Zinan Zhang, Sam Moradzadeh, Andrew Woan, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY, 31 pages"
   type: paper
   link: "https://doi.org/10.1145/3677110"
 
@@ -221,7 +221,7 @@
   title: "Harmful Design in User-Generated Games and its Ethical and Governance Challenges: An Investigation of Design Co-Ideation of Game Creators on Roblox"
   authors: "Zinan Zhang, Sam Moradzadeh, Xinning Gui, and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY, 31 pages"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3677076"
@@ -230,7 +230,7 @@
   title: "“Wow another fake game from YouTube ad“: Unpacking Fake Games Through a Mixed-Methods Investigation"
   authors: "Sam Moradzadeh and Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CHI PLAY, 36 pages"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3677115"
@@ -239,7 +239,7 @@
   title: "Casual Competition by Design: A Study of the All Random All Mid (ARAM) Mode in League of Legends"
   authors: "Zinan Zhang and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CSCW2, 28 pages"
   type: paper
   link: "https://doi.org/10.1145/3686992"
 
@@ -247,7 +247,7 @@
   title: "Collective Privacy Sensemaking on Social Media about Period and Fertility Tracking post Roe v. Wade"
   authors: "Qiurong Song, Renkai Ma, Yubo Kou, and Xinning Gui"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CSCW1"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 8, CSCW1, 35 pages"
   type: paper
   link: "https://doi.org/10.1145/3641000"
 
@@ -255,7 +255,7 @@
   title: "The Ecology of Harmful Design: Risk and Safety of Game Making on a Metaverse Platform"
   authors: "Yubo Kou, Yingfan Zhou, Zinan Zhang, and Xinning Gui"
   venue: "DIS"
-  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS 2024), Copenhagen, Denmark"
+  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS 2024), Copenhagen, Denmark, 1842–1856"
   type: paper
   link: "https://doi.org/10.1145/3643834.3660678"
 
@@ -263,7 +263,7 @@
   title: "Labeling in the Dark: Exploring Content Creators’ and Consumers’ Experiences with Content Classification for Child Safety on YouTube"
   authors: "Renkai Ma, Zinan Zhang, Xinning Gui, and Yubo Kou"
   venue: "DIS"
-  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS 2024), Copenhagen, Denmark"
+  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS 2024), Copenhagen, Denmark, 1518–1532"
   type: paper
   link: "https://doi.org/10.1145/3643834.3661565"
 
@@ -271,7 +271,7 @@
   title: "“At the end of the day, I am accountable”: Gig Workers’ Self-Tracking for Multi-Dimensional Accountability Management"
   authors: "Rie Helene (Lindy) Hernandez, Qiurong Song, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI, 20 pages"
   type: paper
   link: "https://doi.org/10.1145/3613904.3642151"
 
@@ -279,7 +279,7 @@
   title: "“Our Users’ Privacy is Paramount to Us”: A Discourse Analysis of How Period and Fertility Tracking App Companies Address the Roe v Wade Overturn"
   authors: "Qiurong Song, Rie Helene (Lindy) Hernandez, Yubo Kou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI, 21 pages"
   type: paper
   link: "https://doi.org/10.1145/3613904.3642384"
 
@@ -287,7 +287,7 @@
   title: "Trading as Gambling: Social Investing and Financial Risks on the r/WallStreetBets subreddit"
   authors: "Yubo Kou, Sam Moradzadeh, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI, 17 pages"
   type: paper
   link: "https://doi.org/10.1145/3613904.3642768"
 
@@ -295,7 +295,7 @@
   title: "Community Begins Where Moderation Ends: Peer Support and Its Implications for Community-Based Rehabilitation"
   authors: "Yubo Kou, Renkai Ma, Zinan Zhang, Yingfan Zhou, and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems 2024 (CHI 2024), Honolulu, HI, 18 pages"
   type: paper
   link: "https://doi.org/10.1145/3613904.3642675"
 
@@ -310,7 +310,7 @@
   title: "Investigating the emotional experiences in eSports spectatorship: The case of League of Legends"
   authors: "Francesco Cauteruccio and Yubo Kou"
   venue: "IP&M"
-  venue_full: "Information Processing & Management, 60, 6"
+  venue_full: "Information Processing & Management, 60, 6, Article 103516"
   type: paper
   link: "https://doi.org/10.1016/j.ipm.2023.103516"
 
@@ -318,7 +318,7 @@
   title: "How Do Users Experience Moderation?: A Systematic Literature Review"
   authors: "Renkai Ma, Yue You, Xinning Gui, and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 7, CSCW2, 278"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 7, CSCW2, Article 278, 30 pages"
   type: paper
   link: "https://doi.org/10.1145/3610069"
 
@@ -326,7 +326,7 @@
   title: "\"Defaulting to boilerplate answers, they didn’t engage in a genuine conversation\": Dimensions of Transparency Design in Creator Moderation"
   authors: "Renkai Ma and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 7, CSCW1, 44"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 7, CSCW1, Article 44, 26 pages"
   type: paper
   link: "https://doi.org/10.1145/3579477"
 
@@ -334,7 +334,7 @@
   title: "Harmful Design in the Metaverse and How to Mitigate it: A Case Study of User-Generated Virtual Worlds on Roblox"
   authors: "Yubo Kou and Xinning Gui"
   venue: "DIS"
-  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS), Pittsburgh, USA"
+  venue_full: "Proceedings of the ACM SIGCHI Conference on Designing Interactive Systems (DIS), Pittsburgh, USA, 175–188"
   type: paper
   link: "https://doi.org/10.1145/3563657.3595960"
 
@@ -342,7 +342,7 @@
   title: "Transparency, Fairness, and Coping: How Players Experience Moderation in Multiplayer Online Games"
   authors: "Renkai Ma, Yao Li, and Yubo Kou"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany, 21 pages"
   type: paper
   link: "https://doi.org/10.1145/3544548.3581097"
 
@@ -350,7 +350,7 @@
   title: "Multi-Platform Content Creation: The Configuration of Creator Ecology through Platform Prioritization, Content Synchronization, and Audience Management"
   authors: "Renkai Ma, Xinning Gui, and Yubo Kou"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany, 19 pages"
   type: paper
   link: "https://doi.org/10.1145/3544548.3581106"
 
@@ -358,7 +358,7 @@
   title: "Esports Governance: An Analysis of Rule Enforcement in League of Legends"
   authors: "Renkai Ma, Xinning Gui, and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 6, CSCW2, Article 440"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 6, CSCW2, Article 440, 28 pages"
   type: paper
   link: "https://doi.org/10.1145/3555541"
 
@@ -366,7 +366,7 @@
   title: "\"I'm not sure what difference is between their content and mine, other than the person itself\": A Study of Fairness Perception of Content Moderation on YouTube"
   authors: "Renkai Ma and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 6, CSCW2, Article 425"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 6, CSCW2, Article 425, 28 pages"
   type: paper
   link: "https://doi.org/10.1145/3555150"
 
@@ -374,7 +374,7 @@
   title: "\"As Uploaders, We Have the Responsibility\": Individualized Professionalization of Bilibili Uploaders"
   authors: "Xianghua Ding, Yubo Kou, Yiwen Xu, and Peng Zhang"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), New Orleans, LA, USA"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), New Orleans, LA, USA, 14 pages"
   type: paper
   link: "https://doi.org/10.1145/3491102.3517509"
 
@@ -382,7 +382,7 @@
   title: "“I am not a YouTuber who can make whatever video I want. I have to keep appeasing algorithms”: Bureaucracy of Creator Moderation on YouTube"
   authors: "Renkai Ma and Yubo Kou"
   venue: "CSCW Companion"
-  venue_full: "ACM Conference Companion on Computer Supported Cooperative Work & Social Computing, Online"
+  venue_full: "ACM Conference Companion on Computer Supported Cooperative Work & Social Computing, Online, 8–13"
   type: other
   link: "https://doi.org/10.1145/3500868.3559445"
 
@@ -390,7 +390,7 @@
   title: "With Help from Afar: Cross-Local Communication in an Online COVID-19 Pandemic Community"
   authors: "Chun-Hua Tsai, Xinning Gui, Yubo Kou, and John M. Carroll"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 321"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 321, 24 pages"
   type: paper
   link: "https://doi.org/10.1145/3476062"
 
@@ -398,7 +398,7 @@
   title: "\"How advertiser-friendly is my video?\": YouTuber’s Socioeconomic Interactions with Algorithmic Content Moderation"
   authors: "Renkai Ma and Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 429"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 429, 25 pages"
   type: paper
   link: "https://doi.org/10.1145/3479573"
 
@@ -406,7 +406,7 @@
   title: "Punishment and Its Discontents: An Analysis of Permanent Ban in an Online Game Community"
   authors: "Yubo Kou"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 334"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 5, CSCW2, Article 334, 21 pages"
   type: paper
   link: "https://doi.org/10.1145/3476075"
 
@@ -414,7 +414,7 @@
   title: "Flag and Flaggability in Automated Moderation: The Case of Reporting Toxic Behavior in an Online Game Community"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan, 12 pages"
   type: paper
   link: "https://doi.org/10.1145/3411764.3445279"
 
@@ -422,7 +422,7 @@
   title: "Exploring and Promoting Diagnostic Transparency and Explainability in Online Symptom Checkers"
   authors: "Chun-Hua Tsai, Yue You, Xinning Gui, Yubo Kou, John M. Carroll"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan, 17 pages"
   type: paper
   link: "https://doi.org/10.1145/3411764.3445101"
 
@@ -430,7 +430,7 @@
   title: "The Medical Authority of AI: A Study of AI-enabled Consumer-Facing Health Technology"
   authors: "Yue You, Yubo Kou, Xianghua Ding, Xinning Gui"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Yokohama, Japan, 16 pages"
   type: paper
   link: "https://doi.org/10.1145/3411764.3445657"
 
@@ -438,7 +438,7 @@
   title: "Mediating Community-AI Interaction through Situated Explanation: The Case of AI-Led Moderation"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 102"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 102, 27 pages"
   type: paper
   link: "https://doi.org/10.1145/3415173"
 
@@ -446,7 +446,7 @@
   title: "Emotion Regulation in eSports Gaming: a Qualitative Study of League of Legends"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 158"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 158, 25 pages"
   type: paper
   link: "https://doi.org/10.1145/3415229"
 
@@ -454,7 +454,7 @@
   title: "Mobile Collocated Gaming: Collaborative Play and Meaning-Making on a University Campus"
   authors: "Xun Zhang, Xinning Gui, Yubo Kou, and Yukun Li"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 142"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 4, CSCW2, Article 142, 24 pages"
   type: paper
   link: "https://doi.org/10.1145/3415213"
 
@@ -462,7 +462,7 @@
   title: "Toxic Behaviors in Team-Based Competitive Gaming: The Case of League of Legends"
   authors: "Yubo Kou"
   venue: "CHI PLAY"
-  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Ottawa, Canada"
+  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Ottawa, Canada, 81–92"
   type: paper
   link: "https://doi.org/10.1145/3410404.3414243"
 
@@ -470,7 +470,7 @@
   title: "Live Streaming as Co-Performance: Dynamics between Center and Periphery in Theatrical Engagement"
   authors: "Jie Li, Xinning Gui, Yubo Kou, and Yukun Li"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 3, CSCW, Article 64"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 3, CSCW, Article 64, 22 pages"
   type: paper
   link: "https://doi.org/10.1145/3359166"
 
@@ -478,7 +478,7 @@
   title: "Culturally-Embedded Visual Literacy: A Study of Impression Management via Emoticon, Emoji, Sticker, and Meme on Social Media in China"
   authors: "Yuan Wang, Yukun Li, Xinning Gui, Yubo Kou, and Fenglian Liu"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 3, CSCW, Article 68"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 3, CSCW, Article 68, 24 pages"
   type: paper
   link: "https://doi.org/10.1145/3359170"
 
@@ -486,7 +486,7 @@
   title: "Co-Producing, Curating, and Defining Design Knowledge in an Online Practitioner Community"
   authors: "Colin M. Gray and Yubo Kou"
   venue: "CoDesign"
-  venue_full: "CoDesign, 15, 1, 41-58"
+  venue_full: "CoDesign, 15, 1, 41–58"
   type: paper
   link: "https://doi.org/10.1080/15710882.2018.1563193"
 
@@ -502,7 +502,7 @@
   title: "“Just my intuition”: Awareness of versus Acting on Political News Misinformation"
   authors: "Yong Ming Kow, Yubo Kou, Xitong Zhu, and Wang Hin Sy"
   venue: "iConference"
-  venue_full: "iConference 2019, Washington DC, USA"
+  venue_full: "iConference 2019, Washington DC, USA, 469–480"
   type: paper
   link: "https://doi.org/10.1007/978-3-030-15742-5_45"
 
@@ -510,7 +510,7 @@
   title: "Turn to the Self in Human-Computer Interaction: Care of the Self in Negotiating the Human-Technology Relationship"
   authors: "Yubo Kou, Xinning Gui, Yunan Chen, and Bonnie Nardi"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Glasgow, UK"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Glasgow, UK, 15 pages"
   type: paper
   link: "https://doi.org/10.1145/3290605.3300711"
 
@@ -518,7 +518,7 @@
   title: "A Practice-Led Account of the Conceptual Evolution of UX Knowledge"
   authors: "Yubo Kou and Colin M. Gray"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Glasgow, UK"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Glasgow, UK, 13 pages"
   type: paper
   link: "https://doi.org/10.1145/3290605.3300279"
 
@@ -526,7 +526,7 @@
   title: "Understanding Social Roles in an Online Community of Volatile Practice: A Study of User Experience Practitioners on Reddit"
   authors: "Yubo Kou, Colin M. Gray, Austin L. Toombs, and Robin S. Adams"
   venue: "ACM TSC"
-  venue_full: "ACM Transactions on Social Computing, 1, 4, 1-22"
+  venue_full: "ACM Transactions on Social Computing, 1, 4, 1–22"
   type: paper
   link: "https://doi.org/10.1145/3283827"
 
@@ -534,7 +534,7 @@
   title: "Entangled with Numbers: Quantified Self and Others in a Team-Based Online Game"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 93"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 93, 25 pages"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3274362"
@@ -543,7 +543,7 @@
   title: "\"What do you recommend a complete beginner like me to practice?\": Professional Self-Disclosure in an Online Community"
   authors: "Yubo Kou and Colin M. Gray"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 94"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 94, 24 pages"
   type: paper
   link: "https://doi.org/10.1145/3274363"
 
@@ -551,7 +551,7 @@
   title: "Tell Me Before You Stream Me: Managing Information Disclosure in Video Game Live Streaming"
   authors: "Yao Li, Yubo Kou, Je Seok Lee, and Alfred Kobsa"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 107"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 2, CSCW, Article 107, 18 pages"
   type: paper
   link: "https://doi.org/10.1145/3274376"
 
@@ -567,7 +567,7 @@
   title: "The Politics of Titling: The Representation of Countries in CHI Papers"
   authors: "Yubo Kou, Colin M. Gray, Austin L. Toombs, and Bonnie Nardi"
   venue: "alt.chi"
-  venue_full: "alt.chi 2018, Montréal, Canada"
+  venue_full: "alt.chi 2018, Montréal, Canada, 10 pages"
   type: paper
   link: "https://doi.org/10.1145/3170427.3188409"
 
@@ -575,7 +575,7 @@
   title: "Complex Mediation in the Formation of Political Opinions"
   authors: "Yubo Kou and Bonnie Nardi"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada, 15 pages"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3173574.3174210"
@@ -584,7 +584,7 @@
   title: "Playing with Streakiness in Online Games: How Players Perceive and React to Winning and Losing Streaks in League of Legends"
   authors: "Yubo Kou, Yao Li, Xinning Gui, and Eli Suzuki-Gill"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada, 14 pages"
   type: paper
   link: "https://doi.org/10.1145/3173574.3174152"
 
@@ -592,7 +592,7 @@
   title: "Multidimensional Risk Communication: Public discourse on Risks during an Emerging Epidemic"
   authors: "Xinning Gui, Yubo Kou, Kathleen H. Pine, Elisa Ladaw, Harold Kim, Eli Suzuki-Gill, and Yunan Chen"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada, 14 pages"
   type: paper
   link: "https://doi.org/10.1145/3173574.3173788"
 
@@ -600,7 +600,7 @@
   title: "The Dark (Patterns) Side of UX Design"
   authors: "Colin M. Gray, Yubo Kou, Bryan Battles, Joseph Hoggatt, and Austin L. Toombs"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Montréal, Canada, 14 pages"
   type: paper
   link: "https://doi.org/10.1145/3173574.3174108"
 
@@ -608,7 +608,7 @@
   title: "Towards Professionalization in an Online Community of Emerging Occupation: Discourses among UX Practitioners"
   authors: "Yubo Kou and Colin M. Gray"
   venue: "GROUP"
-  venue_full: "the ACM International Conference on Supporting Group Work (GROUP), FL, USA"
+  venue_full: "the ACM International Conference on Supporting Group Work (GROUP), FL, USA, 322–334"
   type: paper
   link: "https://doi.org/10.1145/3148330.3148352"
 
@@ -624,7 +624,7 @@
   title: "Exploring the Knowledge Creation Practices of UX Designers on Stack Exchange"
   authors: "Yubo Kou and Colin M. Gray"
   venue: "DIS Companion"
-  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Hong Kong, China"
+  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Hong Kong, China, 69–74"
   type: other
   link: "https://doi.org/10.1145/3197391.3205414"
 
@@ -640,7 +640,7 @@
   title: "Conspiracy Talk on Social Media: Collective Sensemaking during a Public Health Crisis"
   authors: "Yubo Kou, Xinning Gui, Yunan Chen, and Kathleen Pine"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 61"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 61, 21 pages"
   type: paper
   link: "https://doi.org/10.1145/3134696"
 
@@ -648,7 +648,7 @@
   title: "Managing Disruptive Behavior through Non-Hierarchical Governance: Crowdsourcing in League of Legends and Weibo"
   authors: "Yubo Kou, Xinning Gui, Shaozeng Zhang, and Bonnie Nardi"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 62"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 62, 17 pages"
   type: paper
   link: "https://doi.org/10.1145/3134697"
 
@@ -656,7 +656,7 @@
   title: "Investigating Support Seeking from Peers for Pregnancy in Online Health Communities"
   authors: "Xinning Gui, Yu Chen, Yubo Kou, Kathleen Pine, and Yunan Chen"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 50"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 50, 19 pages"
   type: paper
   link: "https://doi.org/10.1145/3134685"
 
@@ -664,7 +664,7 @@
   title: "One Social Movement, Two Social Media Sites: A Comparative Study of Public Discourses"
   authors: "Yubo Kou, Yong Ming Kow, Xinning Gui, and Waikuen Cheng"
   venue: "JCSCW"
-  venue_full: "Computer Supported Cooperative Work, 26, 4-6, 807-836"
+  venue_full: "Computer Supported Cooperative Work, 26, 4–6, 807–836"
   type: paper
   link: "https://doi.org/10.1007/s10606-017-9284-y"
 
@@ -679,7 +679,7 @@
   title: "Prosocial Behavior in an Online Game Community: an Ethnographic Study"
   authors: "Yubo Kou, Magnus Johansson, and Harko Verhagen"
   venue: "FDG"
-  venue_full: "Foundations of Digital Games (FDG), Hyannis, MA, USA"
+  venue_full: "Foundations of Digital Games (FDG), Hyannis, MA, USA, 6 pages"
   type: paper
   link: "https://doi.org/10.1145/3102071.3102078"
 
@@ -687,7 +687,7 @@
   title: "Exploring Offline Context and Consciousness in Social Media Use"
   authors: "Yubo Kou"
   venue: "INTERACT"
-  venue_full: "International Conference on Human-Computer Interaction (INTERACT), Mumbai, India"
+  venue_full: "International Conference on Human-Computer Interaction (INTERACT), Mumbai, India, 126–135"
   type: paper
   link: "https://doi.org/10.1007/978-3-319-68059-0_8"
 
@@ -695,7 +695,7 @@
   title: "A Confucian Look at Internet Censorship in China"
   authors: "Yubo Kou, Bryan Semaan, and Bonnie Nardi"
   venue: "INTERACT"
-  venue_full: "International Conference on Human-Computer Interaction (INTERACT), Mumbai, India"
+  venue_full: "International Conference on Human-Computer Interaction (INTERACT), Mumbai, India, 377–398"
   type: paper
   link: "https://doi.org/10.1007/978-3-319-67744-6_25"
 
@@ -703,7 +703,7 @@
   title: "Managing Uncertainty: Using Social Media for Risk Assessment during a Public Health Crisis"
   authors: "Xinning Gui, Yubo Kou, Kathleen H. Pine, and Yunan Chen"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Denver, CO, USA"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), Denver, CO, USA, 4520–4533"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/3025453.3025891"
@@ -712,7 +712,7 @@
   title: "When Code Governs Community"
   authors: "Yubo Kou and Xinning Gui"
   venue: "HICSS"
-  venue_full: "Hawaii International Conference on System Sciences (HICSS), HI, USA"
+  venue_full: "Hawaii International Conference on System Sciences (HICSS), HI, USA, 2056–2064"
   type: paper
   link: "https://doi.org/10.24251/hicss.2017.249"
 
@@ -720,7 +720,7 @@
   title: "Resisting the Censorship Infrastructure in China"
   authors: "Yubo Kou, Yong Ming Kow, and Xinning Gui"
   venue: "HICSS"
-  venue_full: "Hawaii International Conference on System Sciences (HICSS), HI, USA"
+  venue_full: "Hawaii International Conference on System Sciences (HICSS), HI, USA, 2332–2340"
   type: paper
   link: "https://doi.org/10.24251/hicss.2017.282"
 
@@ -728,7 +728,7 @@
   title: "In Search of UX Translators: Analyzing Researcher-Practitioner Interactions on Twitter"
   authors: "Jason Brier, Colin M. Gray, and Yubo Kou"
   venue: "DIS Companion"
-  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Edinburgh, UK"
+  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Edinburgh, UK, 111–115"
   type: other
   link: "https://doi.org/10.1145/3064857.3079129"
 
@@ -736,7 +736,7 @@
   title: "UX Practitioners’ Engagement with Intermediate-Level Knowledge"
   authors: "Colin M. Gray and Yubo Kou"
   venue: "DIS Companion"
-  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Edinburgh, UK"
+  venue_full: "ACM Conference Companion on Designing Interactive Systems (DIS), Edinburgh, UK, 13–17"
   type: other
   link: "https://doi.org/10.1145/3064857.3079110"
 
@@ -744,7 +744,7 @@
   title: "The Rise and Fall of Moral Labor in an Online Game Community"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CSCW Companion"
-  venue_full: "ACM Conference Companion on Computer Supported Cooperative Work & Social Computing, Portland, OR, USA"
+  venue_full: "ACM Conference Companion on Computer Supported Cooperative Work & Social Computing, Portland, OR, USA, 223–226"
   type: other
   link: "https://doi.org/10.1145/3022198.3026312"
 
@@ -760,7 +760,7 @@
   title: "Ranking Practices and Distinction in League of Legends"
   authors: "Yubo Kou, Xinning Gui, and Yong Ming Kow"
   venue: "CHI PLAY"
-  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Austin, TX, USA"
+  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Austin, TX, USA, 4–9"
   type: paper
   link: "https://doi.org/10.1145/2967934.2968078"
 
@@ -768,7 +768,7 @@
   title: "Mediating the Undercurrents: Using Social Media to Sustain a Social Movement"
   authors: "Yong Ming Kow, Yubo Kou, Bryan Semaan, and Waikuen Cheng"
   venue: "CHI"
-  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), San Jose, CA, USA"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI), San Jose, CA, USA, 3883–3894"
   type: paper
   award: "Best Paper Honorable Mention"
   link: "https://doi.org/10.1145/2858036.2858186"
@@ -777,7 +777,7 @@
   title: "Developing Intuitive Gestures for Spatial Interaction with Large Public Displays"
   authors: "Yubo Kou, Yong Ming Kow, and Kelvin Cheng"
   venue: "HCII"
-  venue_full: "HCI International, Los Angeles, CA, USA"
+  venue_full: "HCI International, Los Angeles, CA, USA, 174–181"
   type: paper
   link: "https://doi.org/10.1007/978-3-319-20804-6_16"
 
@@ -801,7 +801,7 @@
   title: "Playing with Strangers: Understanding Temporary Teams in League of Legends"
   authors: "Yubo Kou and Xinning Gui"
   venue: "CHI PLAY"
-  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Toronto, Canada"
+  venue_full: "ACM SIGCHI Annual Symposium on Computer-Human Interaction in Play, Toronto, Canada, 161–169"
   type: paper
   link: "https://doi.org/10.1145/2658537.2658538"
 
@@ -824,7 +824,7 @@
   title: "DSI: A Method for Indexing Large Graphs Using Distance Set"
   authors: "Yubo Kou, Yukun Li, and Xiaofeng Meng"
   venue: "WAIM"
-  venue_full: "International Conference on Web-Age Information Management (WAIM), Jiuzhaigou, China"
+  venue_full: "International Conference on Web-Age Information Management (WAIM), Jiuzhaigou, China, 297–308"
   type: paper
   link: "https://doi.org/10.1007/978-3-642-14246-8_30"
 
@@ -839,7 +839,7 @@
   title: "An Efficient Method for Constructing Personal DataSpace"
   authors: "Yukun Li, Xiaofeng Meng, and Yubo Kou"
   venue: "WISA"
-  venue_full: "Web Information Systems and Applications Conference (WISA), Xuzhou, China"
+  venue_full: "Web Information Systems and Applications Conference (WISA), Xuzhou, China, 3–8"
   type: paper
   award: "Best Paper"
   link: "https://doi.org/10.1109/wisa.2009.39"

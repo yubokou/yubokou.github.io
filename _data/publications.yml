@@ -94,8 +94,9 @@
   title: "Digital Risks and Coping Practices among Roblox Game Creators"
   authors: "Qiurong Song, Rie Helene (Lindy) Hernandez, Xinning Gui, and Yubo Kou"
   venue: "USENIX Security"
-  venue_full: "USENIX Security 2026"
+  venue_full: "USENIX Security 2026, Baltimore, MD, USA, 6721–6740"
   type: paper
+  link: "https://www.usenix.org/conference/usenixsecurity26/presentation/song-qiurong"
 
 - year: 2026
   title: "Usable Anonymity in Reproductive Health Privacy"
@@ -156,10 +157,11 @@
 
 - year: 2025
   title: "How Predatory Monetization Designs Manifest in Child-Friendly Video Games"
-  authors: "Qiurong Song, Zinan Zhang, Rie Helena (Lindy) Hernandez, Xinning Gui, and Yubo Kou"
+  authors: "Qiurong Song, Zinan Zhang, Rie Helene (Lindy) Hernandez, Xinning Gui, and Yubo Kou"
   venue: "SOUPS"
-  venue_full: "Twenty-First Symposium on Usable Privacy and Security (SOUPS 2025), Seattle, WA, USA"
+  venue_full: "Twenty-First Symposium on Usable Privacy and Security (SOUPS 2025), Seattle, WA, USA, 515–534"
   type: paper
+  link: "https://www.usenix.org/conference/soups2025/presentation/song"
 
 - year: 2025
   title: "Dangerous Playgrounds: Child Players’ Encounters with Design-Mediated Risks on User Generated Game Platforms and Their Safety Practices"
@@ -171,7 +173,7 @@
 
 - year: 2025
   title: "Understanding Users’ Perception of Personally Identifiable Information"
-  authors: "Qiurong Song, Yanlai Wu, Rie Helena (Lindy) Hernandez, Yao Li, Yubo Kou, and Xinning Gui"
+  authors: "Qiurong Song, Yanlai Wu, Rie Helene (Lindy) Hernandez, Yao Li, Yubo Kou, and Xinning Gui"
   venue: "CHI"
   venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan, 24 pages"
   type: paper
@@ -179,7 +181,7 @@
 
 - year: 2025
   title: "“The System is Made to Inherently Push Child Gambling in my Opinion”: Child Safety, Monetization, and Moderation on Roblox"
-  authors: "Yubo Kou, Rie Helena (Lindy) Hernandez, and Xinning Gui"
+  authors: "Yubo Kou, Rie Helene (Lindy) Hernandez, and Xinning Gui"
   venue: "CHI"
   venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2025), Yokohama, Japan, 18 pages"
   type: paper
@@ -632,7 +634,7 @@
   title: "Supporting Distributed Critique through Interpretation and Sense-making in an Online Creative Community"
   authors: "Yubo Kou and Colin M. Gray"
   venue: "CSCW"
-  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 60"
+  venue_full: "Proceedings of the ACM on Human-Computer Interaction, 1, CSCW, Article 60, 18 pages"
   type: paper
   link: "https://doi.org/10.1145/3134695"
 

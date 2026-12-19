@@ -4,6 +4,20 @@
 #   type (paper | other), award (optional), link (optional URL, e.g. DOI or PDF).
 # The homepage shows the first six "paper" entries in this file, so keep the newest papers at the top.
 
+- year: 2027
+  title: "Co-Designing Children’s Online Safety on Social Video Platforms: Multi-Stakeholder Governance and Safety by Infrastructure Design"
+  authors: "Zinan Zhang, Elena Koung, Qiurong Song, Kexin Chen, Yunhan Liu, Renkai Ma, Yuhan Luo, Yao Li, Xinning Gui, and Yubo Kou"
+  venue: "CHI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2027), Pittsburgh, PA, USA (to appear)"
+  type: paper
+
+- year: 2027
+  title: "Managing a Moving Target: Parental Safety Practices on User-Generated Game Platforms"
+  authors: "Qiurong Song, Zinan Zhang, Xinning Gui, and Yubo Kou"
+  venue: "CHI"
+  venue_full: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2027), Pittsburgh, PA, USA (to appear)"
+  type: paper
+
 - year: 2026
   title: "Gaming Together on Discord: Teen Gamer's Cross-Platform Practices"
   authors: "Elena Koung, Xinning Gui, and Yubo Kou"
